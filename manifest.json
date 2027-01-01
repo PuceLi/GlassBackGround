@@ -2,6 +2,8 @@
     "name": "${modName}",
     "entry": "${modFile}",
     "version": "${modVersion}",
+    "author": "PuceLi",
+    "description": "Blur effect",
     "type": "native",
     "platform": "${modPlatform}"
 }
